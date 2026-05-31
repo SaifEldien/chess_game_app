@@ -50,4 +50,4 @@ The project follows **Strict Clean Architecture** principles:
 - **Typography**: Heavy weights and letter-spacing for a premium feel.
 
 ---
-Built By Saif ❤️ s.
+Built By Saif ❤️ .
